@@ -1,0 +1,28 @@
+2475: 字符串排序
+时间限制: 1 Sec    内存限制: 128 MB
+来源: ZJGSU OJ
+OJ 页面: http://10.21.11.101/JudgeOnline/problem.php?cid=5397&pid=3
+
+【题目描述】
+编写一个书名排序程序，在主函数中输入n（n<=10）个书名存入一个二维数组，用函数void sort(char *name[],int n)实现他们的字典顺序，并用函数print(char *name[],int n)输出n个书名。
+
+【输入】
+第一行为整数n,后面n行是n个字符串表示的书名。
+
+【输出】
+排序后的书名，每行一个。
+
+【样例输入】
+5
+Follow me
+BASIC
+Great Wall
+FORTRAN
+Computer
+
+【样例输出】
+BASIC
+Computer
+FORTRAN
+Follow me
+Great Wall

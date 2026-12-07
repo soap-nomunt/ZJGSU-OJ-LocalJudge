@@ -1,0 +1,14 @@
+{
+  "id": 1230,
+  "title": "最多约数问题",
+  "time_limit": 1.0,
+  "memory_limit": 64,
+  "special_judge": false,
+  "sample_count": 1,
+  "reference_sids": [
+    1642213
+  ],
+  "generated_count": 7,
+  "test_count": 8,
+  "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+}

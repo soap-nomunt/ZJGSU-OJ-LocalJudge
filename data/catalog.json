@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-03 23:53:51",
+  "generated_at": "2026-12-07 11:46:51",
   "problems": {
     "1000": {
       "title": "A+B Problem",
@@ -1683,7 +1683,759 @@
       "generated_count": 7,
       "test_count": 8,
       "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "1991": {
+      "title": "很长整数相加（数组）[难]",
+      "cid": 5351,
+      "pid": 0,
+      "time_limit": 1.0,
+      "memory_limit": 32,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1627927
+      ],
+      "statement": "statements/1991.txt",
+      "generated_count": 6,
+      "test_count": 7,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2013": {
+      "title": "最长等值数列段始末位置判断",
+      "cid": 5351,
+      "pid": 1,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1627944
+      ],
+      "statement": "statements/2013.txt",
+      "generated_count": 5,
+      "test_count": 6,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2546": {
+      "title": "美妙的缘分",
+      "cid": 5351,
+      "pid": 2,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1627975
+      ],
+      "statement": "statements/2546.txt",
+      "generated_count": 7,
+      "test_count": 8,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2547": {
+      "title": "数组奇偶排序",
+      "cid": 5351,
+      "pid": 3,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1627991
+      ],
+      "statement": "statements/2547.txt",
+      "generated_count": 7,
+      "test_count": 8,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2548": {
+      "title": "数论6174",
+      "cid": 5351,
+      "pid": 4,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1628062
+      ],
+      "statement": "statements/2548.txt",
+      "generated_count": 7,
+      "test_count": 8,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2550": {
+      "title": "阶乘分解",
+      "cid": 5351,
+      "pid": 5,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1628111
+      ],
+      "statement": "statements/2550.txt",
+      "generated_count": 4,
+      "test_count": 5,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "1313": {
+      "title": "勤劳的CSW",
+      "cid": 5352,
+      "pid": 0,
+      "time_limit": 1.0,
+      "memory_limit": 64,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1630026
+      ],
+      "statement": "statements/1313.txt",
+      "generated_count": 7,
+      "test_count": 8,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "1398": {
+      "title": "香蕉还是相交？",
+      "cid": 5352,
+      "pid": 1,
+      "time_limit": 1.0,
+      "memory_limit": 64,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1630029
+      ],
+      "statement": "statements/1398.txt",
+      "generated_count": 8,
+      "test_count": 9,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2007": {
+      "title": "电话号码加密（数组or指针）[易]",
+      "cid": 5352,
+      "pid": 2,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1630036
+      ],
+      "statement": "statements/2007.txt",
+      "generated_count": 6,
+      "test_count": 7,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2017": {
+      "title": "洗牌复原-综合[中]",
+      "cid": 5352,
+      "pid": 3,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1630047
+      ],
+      "statement": "statements/2017.txt",
+      "generated_count": 8,
+      "test_count": 9,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2028": {
+      "title": "孪生质数问题 -[中]",
+      "cid": 5352,
+      "pid": 4,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1630054
+      ],
+      "statement": "statements/2028.txt",
+      "generated_count": 5,
+      "test_count": 6,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2323": {
+      "title": "E_可怜小凡_模拟_lv4",
+      "cid": 5352,
+      "pid": 5,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1630096
+      ],
+      "statement": "statements/2323.txt",
+      "generated_count": 6,
+      "test_count": 7,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2262": {
+      "title": "判断凹凸（数学题）",
+      "cid": 5364,
+      "pid": 0,
+      "time_limit": 1.0,
+      "memory_limit": 32,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1638907
+      ],
+      "statement": "statements/2262.txt",
+      "generated_count": 6,
+      "test_count": 7,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2263": {
+      "title": "逃出湖心（数学题）",
+      "cid": 5364,
+      "pid": 1,
+      "time_limit": 1.0,
+      "memory_limit": 32,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1638933
+      ],
+      "statement": "statements/2263.txt",
+      "generated_count": 8,
+      "test_count": 9,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2319": {
+      "title": "A_人品爆发_数学_lv3",
+      "cid": 5364,
+      "pid": 2,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1638966
+      ],
+      "statement": "statements/2319.txt",
+      "generated_count": 7,
+      "test_count": 8,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2322": {
+      "title": "D_进制转换_进制_lv2",
+      "cid": 5364,
+      "pid": 3,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1638992
+      ],
+      "statement": "statements/2322.txt",
+      "generated_count": 7,
+      "test_count": 8,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2018": {
+      "title": "伯努利装错信封问题-综合[难]",
+      "cid": 5364,
+      "pid": 5,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1639062
+      ],
+      "statement": "statements/2018.txt",
+      "generated_count": 5,
+      "test_count": 6,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "1074": {
+      "title": "等值数目",
+      "cid": 5365,
+      "pid": 0,
+      "time_limit": 1.0,
+      "memory_limit": 64,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1642211
+      ],
+      "statement": "statements/1074.txt",
+      "generated_count": 6,
+      "test_count": 7,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "1230": {
+      "title": "最多约数问题",
+      "cid": 5365,
+      "pid": 1,
+      "time_limit": 1.0,
+      "memory_limit": 64,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1642213
+      ],
+      "statement": "statements/1230.txt",
+      "generated_count": 7,
+      "test_count": 8,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "1760": {
+      "title": "盐荒子孙（15分）",
+      "cid": 5365,
+      "pid": 2,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1642217
+      ],
+      "statement": "statements/1760.txt",
+      "generated_count": 4,
+      "test_count": 5,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2502": {
+      "title": "有序字符串合并",
+      "cid": 5365,
+      "pid": 3,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1642218
+      ],
+      "statement": "statements/2502.txt",
+      "generated_count": 8,
+      "test_count": 9,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2553": {
+      "title": "串段",
+      "cid": 5365,
+      "pid": 4,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1642228
+      ],
+      "statement": "statements/2553.txt",
+      "generated_count": 7,
+      "test_count": 8,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2549": {
+      "title": "字母重排",
+      "cid": 5365,
+      "pid": 5,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1642248
+      ],
+      "statement": "statements/2549.txt",
+      "generated_count": 3,
+      "test_count": 4,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2311": {
+      "title": "指针题目1",
+      "cid": 5378,
+      "pid": 0,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1644907
+      ],
+      "statement": "statements/2311.txt",
+      "generated_count": 6,
+      "test_count": 7,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2312": {
+      "title": "指针问题2",
+      "cid": 5378,
+      "pid": 1,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1644909
+      ],
+      "statement": "statements/2312.txt",
+      "generated_count": 5,
+      "test_count": 6,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2313": {
+      "title": "指针问题3",
+      "cid": 5378,
+      "pid": 2,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1644919
+      ],
+      "statement": "statements/2313.txt",
+      "generated_count": 5,
+      "test_count": 6,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2314": {
+      "title": "指针问题4",
+      "cid": 5378,
+      "pid": 3,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1644926
+      ],
+      "statement": "statements/2314.txt",
+      "generated_count": 6,
+      "test_count": 7,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2265": {
+      "title": "手动字符串比较（指针题）",
+      "cid": 5378,
+      "pid": 4,
+      "time_limit": 1.0,
+      "memory_limit": 32,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1644950
+      ],
+      "statement": "statements/2265.txt",
+      "generated_count": 5,
+      "test_count": 6,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2019": {
+      "title": "三阶素数幻方-综合[难]",
+      "cid": 5378,
+      "pid": 5,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1645001
+      ],
+      "statement": "statements/2019.txt",
+      "generated_count": 7,
+      "test_count": 8,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2267": {
+      "title": "报数（指针题）",
+      "cid": 5379,
+      "pid": 0,
+      "time_limit": 1.0,
+      "memory_limit": 32,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1645047
+      ],
+      "statement": "statements/2267.txt",
+      "generated_count": 9,
+      "test_count": 10,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2315": {
+      "title": "指针问题（15分）",
+      "cid": 5379,
+      "pid": 1,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1645064
+      ],
+      "statement": "statements/2315.txt",
+      "generated_count": 4,
+      "test_count": 5,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2317": {
+      "title": "统计字串出现次数（数组or指针）[易] （测试数据完善版）",
+      "cid": 5379,
+      "pid": 2,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1645077
+      ],
+      "statement": "statements/2317.txt",
+      "generated_count": 8,
+      "test_count": 9,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2324": {
+      "title": "字符串处理（指针）",
+      "cid": 5379,
+      "pid": 3,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1648314
+      ],
+      "statement": "statements/2324.txt",
+      "generated_count": 9,
+      "test_count": 10,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2326": {
+      "title": "判断逆序是否相等（字符串+指针）",
+      "cid": 5379,
+      "pid": 4,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1648316
+      ],
+      "statement": "statements/2326.txt",
+      "generated_count": 3,
+      "test_count": 4,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2325": {
+      "title": "大小数相加（字符串+指针）",
+      "cid": 5379,
+      "pid": 5,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1648326
+      ],
+      "statement": "statements/2325.txt",
+      "generated_count": 12,
+      "test_count": 13,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "1505": {
+      "title": "C语言程序设计教程（第三版）课后习题9.2",
+      "cid": 5396,
+      "pid": 0,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1650688
+      ],
+      "statement": "statements/1505.txt",
+      "generated_count": 6,
+      "test_count": 7,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "1507": {
+      "title": "C语言程序设计教程（第三版）课后习题9.4",
+      "cid": 5396,
+      "pid": 1,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1650699
+      ],
+      "statement": "statements/1507.txt",
+      "generated_count": 7,
+      "test_count": 8,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "1509": {
+      "title": "C语言程序设计教程（第三版）课后习题9.8",
+      "cid": 5396,
+      "pid": 2,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1650742
+      ],
+      "statement": "statements/1509.txt",
+      "generated_count": 5,
+      "test_count": 6,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "1998": {
+      "title": "围圈报数-指针[中]",
+      "cid": 5396,
+      "pid": 3,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1650777
+      ],
+      "statement": "statements/1998.txt",
+      "generated_count": 8,
+      "test_count": 9,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2476": {
+      "title": "最长公共单词",
+      "cid": 5396,
+      "pid": 4,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1650852
+      ],
+      "statement": "statements/2476.txt",
+      "generated_count": 8,
+      "test_count": 9,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2499": {
+      "title": "密码情书",
+      "cid": 5396,
+      "pid": 5,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1650874
+      ],
+      "statement": "statements/2499.txt",
+      "generated_count": 6,
+      "test_count": 7,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "1997": {
+      "title": "子串复制(函数+字符串+指针)[中]",
+      "cid": 5397,
+      "pid": 0,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1650892
+      ],
+      "statement": "statements/1997.txt",
+      "generated_count": 6,
+      "test_count": 7,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2264": {
+      "title": "矩阵转换（指针题）",
+      "cid": 5397,
+      "pid": 1,
+      "time_limit": 1.0,
+      "memory_limit": 32,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1650933
+      ],
+      "statement": "statements/2264.txt",
+      "generated_count": 5,
+      "test_count": 6,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2474": {
+      "title": "字符串逆序并连接",
+      "cid": 5397,
+      "pid": 2,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1654628
+      ],
+      "statement": "statements/2474.txt",
+      "generated_count": 5,
+      "test_count": 6,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2475": {
+      "title": "字符串排序",
+      "cid": 5397,
+      "pid": 3,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1654649
+      ],
+      "statement": "statements/2475.txt",
+      "generated_count": 5,
+      "test_count": 6,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2282": {
+      "title": "字符串排序（函数）",
+      "cid": 5397,
+      "pid": 4,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1654654
+      ],
+      "statement": "statements/2282.txt",
+      "generated_count": 5,
+      "test_count": 6,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+    },
+    "2283": {
+      "title": "排序（函数）",
+      "cid": 5397,
+      "pid": 5,
+      "time_limit": 1.0,
+      "memory_limit": 128,
+      "special_judge": false,
+      "sample_count": 1,
+      "reference_sids": [
+        1654658
+      ],
+      "statement": "statements/2283.txt",
+      "generated_count": 4,
+      "test_count": 5,
+      "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
     }
   },
-  "seeded_at": "2026-11-03 23:55:14"
+  "seeded_at": "2026-12-07 11:53:54"
 }

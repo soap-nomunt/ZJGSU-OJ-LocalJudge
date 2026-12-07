@@ -1,0 +1,14 @@
+{
+  "id": 1313,
+  "title": "勤劳的CSW",
+  "time_limit": 1.0,
+  "memory_limit": 64,
+  "special_judge": false,
+  "sample_count": 1,
+  "reference_sids": [
+    1630026
+  ],
+  "generated_count": 7,
+  "test_count": 8,
+  "seed_compiler": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+}

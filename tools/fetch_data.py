@@ -297,7 +297,25 @@ def main() -> None:
     client.login()
 
     problems: list[dict] = []
+    catalog_path = output_dir / "catalog.json"
+    contest_map_path = output_dir / "contest_map.json"
+    version_path = output_dir / "data_version.json"
+    catalog: dict[str, dict] = {}
+    if catalog_path.exists():
+        try:
+            old = json.loads(catalog_path.read_text(encoding="utf-8-sig"))
+            if isinstance(old, dict) and isinstance(old.get("problems"), dict):
+                catalog.update(old["problems"])
+        except (OSError, ValueError):
+            pass
     contest_map: dict[str, dict] = {}
+    if contest_map_path.exists():
+        try:
+            old = json.loads(contest_map_path.read_text(encoding="utf-8-sig"))
+            if isinstance(old, dict):
+                contest_map.update(old)
+        except (OSError, ValueError):
+            pass
     for cid in cids:
         print(f"读取 contest {cid} ...")
         entries = fetch_contest_problems(client, cid)
@@ -311,7 +329,6 @@ def main() -> None:
         time.sleep(0.05)
 
     print(f"共 {len(problems)} 道题")
-    catalog = {}
     for index, problem in enumerate(problems, start=1):
         pid = problem["id"]
         print(f"[{index}/{len(problems)}] 抓取 {pid} {problem['title']} ...")
@@ -407,13 +424,21 @@ def main() -> None:
     (output_dir / "contest_map.json").write_text(
         json.dumps(contest_map, ensure_ascii=False, indent=2), encoding="utf-8"
     )
-    version = {
-        "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "problems": len(catalog),
-        "tests": 0,
-        "compiler": "",
-    }
-    (output_dir / "data_version.json").write_text(
+    version: dict = {}
+    if version_path.exists():
+        try:
+            old = json.loads(version_path.read_text(encoding="utf-8-sig"))
+            if isinstance(old, dict):
+                version.update(old)
+        except (OSError, ValueError):
+            pass
+    version.update(
+        {
+            "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+            "problems": len(catalog),
+        }
+    )
+    version_path.write_text(
         json.dumps(version, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     print(f"完成：{len(catalog)} 道题，数据目录 {output_dir}")

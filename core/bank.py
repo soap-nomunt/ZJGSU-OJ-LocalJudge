@@ -66,12 +66,18 @@ def discover_banks() -> list[Bank]:
         if not ids:
             continue
         banks.append(Bank(path.stem, path, ids))
-    banks.sort(
-        key=lambda bank: (
-            0 if "月考" in bank.name else 1 if "期中" in bank.name else 2,
-            bank.name,
-        )
-    )
+    def bank_rank(name: str) -> int:
+        if "第一次月考" in name:
+            return 0
+        if "期中" in name:
+            return 1
+        if "第三次月考" in name:
+            return 2
+        if "月考" in name:
+            return 3
+        return 4
+
+    banks.sort(key=lambda bank: (bank_rank(bank.name), bank.name))
     return banks
 
 
